@@ -1,6 +1,6 @@
 Oracle
 
-``SQL
+```SQL
   select distinct 
    ai.index_name             index_name, 
    case ai.uniqueness 
@@ -38,4 +38,4 @@ Oracle
    and 
    ai.index_name = ac.constraint_name(+) 
   order by ai.index_name;
-``
+```
